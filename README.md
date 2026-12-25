@@ -1,6 +1,28 @@
 # VerifiedProtocol — Decentralized Skill Reputation Layer
 
-**Production-grade decentralized skill reputation protocol built on Algorand.**
+**A decentralized skill reputation prototype built on Algorand.**
+
+> **Status (December 2026):** a hackathon prototype from February and March 2026, no longer developed. The [website](https://verifi-ed.vercel.app) still opens, but the hosted API behind it is offline. The contract runs on the Algorand test network only.
+
+![The page for submitting evidence of work](docs/images/home.png)
+
+## The story
+
+**Why I built it.** A degree says you passed. It doesn't show what you can do. At the RIFT '26 hackathon I tried the opposite: score the work itself, then store the result where nobody can edit it. I kept working on it for five weeks after the event.
+
+**What I learned**
+
+- Writing and deploying a smart contract with AlgoKit
+- A blockchain can prove a record wasn't changed. It can't prove the record was true to begin with
+- Scoring someone's skill is the hard part, and it needs testing against real people
+
+**With more time**
+
+- Test the scores against real reviewers before storing anything
+- Ask an employer whether they'd trust it, before building more
+- Try it without a blockchain and see what is lost
+
+**Where it stands.** Finished as a prototype. The page opens, but the hosted API is gone, so analysis doesn't work online. The backend has to be hosted again to bring it back.
 
 ## 🎯 Overview
 
@@ -8,7 +30,7 @@ VerifiedProtocol is a decentralized infrastructure for AI-verified talent reputa
 - **On-chain attestations** on Algorand blockchain
 - **Deterministic AI scoring** without external API dependencies
 - **Time-decay reputation** with trust index computation
-- **Production-ready architecture** with retry logic, error handling, and monitoring
+- **Backend** with retry logic, error handling, and monitoring
 
 ## 🏗️ Architecture
   
